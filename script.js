@@ -2864,15 +2864,15 @@ const notes = [
             </tr>
             <tr>
                 <td>Refund</td>
-                <td>7-9 Business Days</td>
+                <td>5-7 Business Days</td>
             </tr>
             <tr>
                 <td>Exchange</td>
-                <td>7-14 Days</td>
+                <td>7-10 Days</td>
             </tr>
             <tr>
                 <td>Merchandise Credit</td>
-                <td>7-9 Business Days</td>
+                <td>5-7 Business Days</td>
             </tr>
         </table>`,
         id="notRtnPlcy"
