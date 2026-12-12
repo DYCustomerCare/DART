@@ -39,8 +39,8 @@ var policy_return_US_exchange_days = "30";
 var policy_return_US_merch_credit_days = "30";
 var policy_return_US_outlet_days = "30";
 
-var policy_return_US_holiday_start = "on or after Monday, November 3rd, 2025";
-var policy_return_US_holiday_end = "through Friday, January 23rd, 2026";
+var policy_return_US_holiday_start = "from Nov 2, 2026 to Dec 24, 2026";
+var policy_return_US_holiday_end = "through Jan 22, 2027";
 
 var policy_shiping_cutoff_weekday = "3PM EST";
 var policy_shiping_cutoff_weekend = "12PM EST";
